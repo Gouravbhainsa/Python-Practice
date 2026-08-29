@@ -12,9 +12,7 @@ class employee:
             print("Salary Increased.")
         else :
             print("Salary remains Same.")
-
-    
-
+            
 employee1 = employee(25000)
 print("Past Salary:", employee1.get_salary())
 employee1.increased_salary(5000)
